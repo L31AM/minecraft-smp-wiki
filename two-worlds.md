@@ -1,6 +1,6 @@
 # 🌍 兩個世界：survival 和 creative
 
-[← 回目錄](README.md)
+[← 回目錄](README.md) ・ [English](two-worlds.en.md)
 
 連上伺服器之後，其實有兩個世界：
 

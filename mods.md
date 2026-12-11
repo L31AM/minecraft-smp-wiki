@@ -1,6 +1,6 @@
 # 🧩 推薦安裝的 mod
 
-[← 回目錄](README.md)
+[← 回目錄](README.md) ・ [English](mods.en.md)
 
 **全部都是選裝。** 不裝也能正常玩，裝了會多一點功能。
 

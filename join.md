@@ -1,6 +1,6 @@
 # 🚪 加入伺服器
 
-[← 回目錄](README.md)
+[← 回目錄](README.md) ・ [English](join.en.md)
 
 ## 你需要
 
