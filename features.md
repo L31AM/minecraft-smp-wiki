@@ -1,15 +1,14 @@
-# ✨ 伺服器小功能（datapack）
+# ✨ 伺服器小功能
 
 [← 回目錄](README.md) ・ [English](features.en.md)
 
-伺服器裝了一些 **datapack**，讓原版玩起來更方便。**你不用裝任何東西**，進來就能用。survival 和 creative 都有。
+伺服器裝了一些 **mod 和 datapack**，讓原版玩起來更方便。**你不用裝任何東西**，進來就能用。survival 和 creative 都有。
 
 ## 常用指令
 
 | 指令 | 做什麼 |
 |---|---|
 | `/list` | 看現在誰在線上 |
-| `/trigger sit` | 原地坐下（在哪裡都可以坐） |
 | `/server creative`、`/server survival` | 切換世界（見 [兩個世界](two-worlds.md)） |
 
 > `/trigger` 開頭的指令打到一半按 `Tab`，可以看到還有哪些能用。
@@ -18,15 +17,18 @@
 
 | 功能 | 怎麼用 |
 |---|---|
-| 🪑 **到處坐（Sit Anywhere）** | 輸入 `/trigger sit` 就會坐下，蹲下（按 `Shift`）就站起來 |
+| 🪑 **到處坐（Vanilla Refresh）** | **空手**、**看正下方**、蹲下（按住 `Shift`）再按右鍵就會坐下，再蹲下就站起來。`/trigger sit` 已經不能用了 |
 | ⛏️ **連鎖挖礦（Veinminer）** | 用工具挖一個方塊，**相連的同一種方塊會一起挖掉**（例如一整條礦脈）。目前**所有工具都能用**，之後可能改成要附魔才有 |
-| 🪓 **一次砍整棵樹（TreeCapitator）** | 用斧頭砍樹幹，整棵樹會一起倒下。輸入 `/trigger TreeCapitator` 可以打開設定 |
+| 🪓 **一次砍整棵樹（TreeCapitator Lite）** | 用斧頭砍樹幹，整棵樹會一起被砍掉（沒有倒下動畫）。**蹲下砍**就只砍一格 |
 | 📦 **不用放下就能開界伏盒（Quick Shulker Boxes）** | 手上拿著界伏盒，蹲下（按住 `Shift`）再按右鍵，就能直接打開 |
-| 🛋️ **家具（FurniCraft）** | 可以做椅子、桌子、燈之類的裝飾家具。輸入 `/trigger getcatalog` 拿家具目錄 |
-| 💀 **生物頭顱（All Mob Heads）** | 殺生物有機會掉出牠的頭，可以拿來裝飾 |
-| 🧑 **玩家頭顱（Players Drop Heads）** | 玩家被**其他玩家**殺死時，會掉出自己的頭 |
+| 🛋️ **家具（FurniCraft）** | 可以做椅子、桌子、燈之類的裝飾家具。輸入 `/trigger getcatalog` 拿家具目錄。⚠️ **預計下一個版本會移除**，先不要做太多 |
+| 💀 **生物頭顱（Just Mob Heads）** | 殺生物有機會掉出牠的頭，可以拿來裝飾（頭顱獵人成就已經沒有了） |
+| 🧑 **玩家頭顱（Just Player Heads）** | 玩家被**其他玩家**殺死時，會掉出自己的頭 |
 | 💤 **掛機顯示（AFK Display）** | 超過 5 分鐘沒動，名字旁邊會顯示你在掛機 |
-| 🔧 **Vanilla Refresh** | 一堆原版的小改善，玩起來比較順，不用特別學 |
+| 🔧 **Vanilla Refresh** | 一堆原版的小改善（坐下也是它提供的），玩起來比較順，不用特別學 |
+| 🐾 **生物不會越積越多（Let Me Despawn）** | 撿了東西的怪物也會正常消失，東西會掉回地上。**想留住的生物要用命名牌取名字** |
+
+> 2026-12-12 起，上面很多功能從 datapack 換成了 mod，詳見 [更新紀錄](changelog.md)。
 
 ## 會更新嗎？
 

@@ -16,6 +16,7 @@
 | [📦 ChunkSync：把建築複製到 creative](chunksync.md) | `/sync` 完整教學、鎖地 |
 | [🧩 推薦安裝的 mod](mods.md) | 語音、遠景、建築工具（都是選裝） |
 | [❓ 規則和常見問題](faq.md) | 伺服器規則、被踢、語音沒聲音… |
+| [📝 更新紀錄](changelog.md) | 伺服器改了什麼、有什麼跟以前不一樣 |
 | 📥 一鍵安裝模組包（`.mrpack`） | 即將推出 |
 
 ## 🎬 影片教學
@@ -28,6 +29,7 @@
 
 ## 最新消息
 
+- **2026-12-12**：把很多 datapack 換成 mod，伺服器順很多。**頭顱獵人成就沒有了、砍樹沒有倒下動畫了、`/trigger sit` 換成「空手看地上蹲下右鍵」、想留住的生物要用命名牌取名**（見 [更新紀錄](changelog.md)）
 - **2026-12**：新增 creative 世界，可以先在 creative 規劃再到 survival 蓋。用 `/server creative`、`/server survival` 切換
 - **2026-12**：新增 ChunkSync（把 survival 的建築複製到 creative）
 - **2026-12**：可以用 `/trigger sit` 坐下、用連鎖挖礦了（見 [伺服器小功能](features.md)）
